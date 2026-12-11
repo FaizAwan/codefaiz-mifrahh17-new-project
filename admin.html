@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel - Brand Clothes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Admin Panel</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="admin.html">Admin Panel</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="admin-section">
+            <h2>Add New Product</h2>
+            <form id="add-product-form">
+                <label>
+                    Name:
+                    <input type="text" id="add-name" required>
+                </label>
+                <label>
+                    Image URL:
+                    <input type="url" id="add-image" placeholder="https://example.com/image.jpg" required>
+                </label>
+                <label>
+                    Price (PKR):
+                    <input type="number" id="add-price" min="0" required>
+                </label>
+                <button type="submit">Add Product</button>
+            </form>
+        </section>
+
+        <section class="admin-section">
+            <h2>Existing Products</h2>
+            <table id="admin-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Name</th>
+                        <th>Image</th>
+                        <th>Price (PKR)</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- rows injected by JS -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Brand Clothes Admin</p>
+    </footer>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>
